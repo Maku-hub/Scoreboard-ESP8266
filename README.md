@@ -90,9 +90,3 @@ You can find suitable models online by searching for **â€œ8x32 LED Matrix Frameâ
 - Scoreboard is **modular**: the code can serve as a base for more advanced or specialized requirements.
 - Debounce logic included for IR remote signals.
 - Web interface provides real-time monitoring of sensor values and connected clients.
-
----
-
-## Links
-
-- GitHub Repository: [https://github.com/Maku-hub/](https://github.com/Maku-hub/)
